@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class='row'>{% for d in dosen %}<div class='col-md-4 mb-3'><div class='card p-3 shadow text-center'><h1>👨‍🏫</h1><h5>{{d.nama}}</h5><p>{{d.matkul}}</p><small>{{d.email}}</small></div></div>{% endfor %}</div>{% endblock %}
